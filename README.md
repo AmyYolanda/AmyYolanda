@@ -13,7 +13,7 @@
 
 <br/><br/>
 
-### ♡ A LITTLE ABOUT ME
+###  A LITTLE ABOUT ME
 
 🎀 ICT Graduate
 
@@ -27,7 +27,7 @@
 
 <br/>
 
-### ♡ MY TECH WORLD
+###  MY TECH WORLD
 
 <img src="https://skillicons.dev/icons?i=python,java,js,react,html,css,fastapi,postgres,aws,git,github,linux" />
 
