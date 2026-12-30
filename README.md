@@ -16,7 +16,7 @@
 
 <div align="center">
 
-<h2>✧ ABOUT ME ✧</h2>
+<h2> ABOUT ME </h2>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=808080&center=true&vCenter=true&width=650&lines=ICT+Graduate;ICT+Honours+Student;Cybersecurity+Enthusiast;Software+Developer;Creating+with+Code+%26+Creativity" />
 
