@@ -13,13 +13,12 @@
 <img src="./barbie-girl-coder.gif" width="350" alt="Barbie Girl Coder"/>
 
 
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=333333&center=true&vCenter=true&width=500&lines=About+Me" />
+<h2>✧ ABOUT ME ✧</h2>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=1000&color=808080&center=true&vCenter=true&width=650&lines=✧+ICT+Graduate;✧+ICT+Honours+Student;✧+Cybersecurity+Enthusiast;✧+Software+Developer;✧+Creating+with+Code+%26+Creativity" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=808080&center=true&vCenter=true&width=650&lines=ICT+Graduate;ICT+Honours+Student;Cybersecurity+Enthusiast;Software+Developer;Creating+with+Code+%26+Creativity" />
 
 </div>
 
