@@ -15,13 +15,13 @@
 
 ###  A LITTLE ABOUT ME
 
-🎀 ICT Graduate
+ ✨ICT Graduate
 
-💻 ICT Honours Student
+✨ICT Honours Student
 
-🔐 Cybersecurity Enthusiast
+✨Cybersecurity Enthusiast
 
-🌸 Software Developer
+✨Software Developer
 
 ✨ Creating things with code and creativity.
 
