@@ -13,7 +13,7 @@
 
 I'm an ICT graduate passionate about technology, cybersecurity and software development.
 
-💻 Creator of IMPACTWEAVE  
+
 🔐 Exploring Cybersecurity  
 🌸 Learning, building and growing every day.
 <p align="center">
