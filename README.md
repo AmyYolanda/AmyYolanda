@@ -13,3 +13,6 @@ I'm an ICT graduate passionate about technology, cybersecurity and software deve
 💻 Creator of IMPACTWEAVE  
 🔐 Exploring Cybersecurity  
 🌸 Learning, building and growing every day.
+<p align="center">
+  <img src="./yolanda-final-intro.gif" width="800" />
+</p>
