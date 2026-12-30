@@ -7,11 +7,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1500&color=DB7093&center=true&vCenter=true&width=650&lines=Welcome+to+my+little+tech+world!;Pretty+in+Pink%2C+Powered+by+Code;Cybersecurity+%7C+Software+Development;Turning+Ideas+Into+Reality!" />
 
-<br/><br/>
 
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="220" alt="Pink aesthetic"/>
+<div align="center">
 
-<br/><br/>
+<img src="./barbie-girl-coder.gif" width="350" alt="Barbie Girl Coder"/>
+
+</div>
+
 
 ###  A LITTLE ABOUT ME
 
