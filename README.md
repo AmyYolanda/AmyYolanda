@@ -1,16 +1,15 @@
-## Hi there 👋
+<h1 align="center">Hey there! 👋 I'm Yolanda 💗</h1>
 
-<!--
-**AmyYolanda/AmyYolanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Welcome to my little corner of GitHub!</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  "Dream big. Build boldly. Leave your mark."
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+I'm an ICT graduate passionate about technology, cybersecurity and software development.
+
+💻 Creator of IMPACTWEAVE  
+🔐 Exploring Cybersecurity  
+🌸 Learning, building and growing every day.
