@@ -1,5 +1,7 @@
 <h1 align="center">Hey there! 👋 I'm Yolanda 💗</h1>
-
+<p align="center">
+  <img src="./yolanda-impactweave-github-banner.gif" width="100%" />
+</p>
 <h3 align="center">Welcome to my little corner of GitHub!</h3>
 
 <p align="center">
