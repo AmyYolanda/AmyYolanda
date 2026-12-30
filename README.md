@@ -11,3 +11,5 @@
 
 I'm an ICT graduate passionate about technology, cybersecurity and software development.
 
+🔐 Exploring Cybersecurity  
+🌸 Learning, building and growing every day
