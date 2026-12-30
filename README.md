@@ -12,22 +12,19 @@
 
 <img src="./barbie-girl-coder.gif" width="350" alt="Barbie Girl Coder"/>
 
-</div>
 
+<div align="center">
 
-###  A LITTLE ABOUT ME
-
- ✨ICT Graduate
-
-✨ICT Honours Student
-
-✨Cybersecurity Enthusiast
-
-✨Software Developer
-
-✨ Creating things with code and creativity.
+<img src="https://readme-typing-svg.demolab.com?font=Bangers&weight=400&size=32&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=500&lines=%E2%99%A1+A+Little+About+Me+%E2%99%A1" />
 
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=1000&color=DB7093&center=true&vCenter=true&width=600&lines=%E2%9C%A7+ICT+Graduate;%E2%9C%A7+ICT+Honours+Student;%E2%9C%A7+Cybersecurity+Enthusiast;%E2%9C%A7+Software+Developer;%E2%9C%A7+Creating+with+Code+%26+Creativity" />
+
+<br/>
+
+</div>
+
 
 ###  MY TECH WORLD
 
